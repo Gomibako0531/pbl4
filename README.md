@@ -10,6 +10,8 @@
 
 システムの要件定義・UML設計（ユースケース図、ER図、クラス図、シーケンス図）・評価テストの詳細については、最終報告書PDFにまとめています。
 
+Details on system requirements, UML design (use case, ER, class, and sequence diagrams), and evaluation testing are compiled in the final report PDF.
+
 [PBL4FinalReport_GroupB.pdf](https://github.com/user-attachments/files/35786669/PBL4FinalReport_GroupB.pdf)
 
 
